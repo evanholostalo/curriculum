@@ -14,6 +14,8 @@ If not, never fear: you can learn how to build a back-end later using [Node.js](
 
 For those of you who are on the [full-stack Ruby on Rails path](https://www.theodinproject.com/paths/full-stack-ruby-on-rails), the next step is obvious: you get to build your own backend with Rails! In preparation, reread the [Rails lesson on building an API](paths/full-stack-ruby-on-rails/courses/ruby-on-rails/lessons/apis-and-building-your-own) to refresh how to set up a Rails backend that can handle JSON requests.
 
+Note: Some linked resources and examples were originally written for Rails 7. While minor setup differences exist, the overall concepts and React/Rails integration patterns remain largely compatible with Rails 8.
+
 Are you done? Good. Next, it's time to practice allowing your front end JavaScript to talk to your Rails backend using AJAX.  We'll cover some best practices for how to pass data from one to another, but otherwise it's up to you: you've got everything you need to put together those final pieces of the web development puzzle.
 
 #### Outsourcing your backend to Firebase
